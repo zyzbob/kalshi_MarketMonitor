@@ -1,0 +1,8 @@
+# Headless replay client
+httpx>=0.27
+python-dotenv>=1.0
+PyYAML>=6.0
+
+# Capture tooling (run on the machine with the emulator)
+mitmproxy>=11.0
+frida-tools>=13.0

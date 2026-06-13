@@ -1,0 +1,21 @@
+# Copy to config/studio.yaml (gitignored) and fill in from your capture.
+# Most of these are discovered by capturing the app's traffic once.
+
+site_id: 123456            # your studio's Mindbody site/business id
+
+# --- Filled in AFTER capture (see README "Mapping the calls") ---
+api:
+  # The host the app talks to. NOT mindbody.io (that's the website).
+  # Confirm from the capture, e.g. prod-mkt-gateway.mindbody.io / api.mindbody.io
+  base_url: ""
+
+auth:
+  token_url: ""            # e.g. https://signin.mindbodyonline.com/connect/token
+  client_id: ""            # the app's OAuth client_id, seen in the capture
+  scope: ""
+
+booking:
+  # endpoint templates discovered from capture; {site_id}, {class_id} substituted
+  list_classes: ""         # e.g. /v1/classes?site_id={site_id}&date={date}
+  add_to_cart: ""
+  checkout: ""

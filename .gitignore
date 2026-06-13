@@ -1,0 +1,21 @@
+# Secrets & local config
+.env
+config/studio.yaml
+*.creds
+tokens.json
+
+# Captured traffic (may contain auth tokens / personal data — never commit)
+captures/
+*.har
+*.flow
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Tooling
+*.log
+.DS_Store
